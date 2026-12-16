@@ -46,7 +46,9 @@ data class BatchSummary(
     val id: Int,
     val name: String,
     val date: Long,
+    val notes: String,
     val status: String,
+    val completedAt: Long?,
     val totalScanned: Int,
     val differentCodes: Int
 )
